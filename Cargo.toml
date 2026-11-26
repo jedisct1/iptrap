@@ -6,7 +6,6 @@ version = "1.0.10"
 authors = ["Frank Denis <github@pureftpd.org>"]
 description = "Stateless TCP sinkhole and honeypot using SYN cookies, with initial payload capture and JSON logging"
 license = "ISC"
-homepage = "https://github.com/jedisct1/iptrap"
 repository = "https://github.com/jedisct1/iptrap"
 categories = ["command-line-utilities"]
 edition = "2021"
