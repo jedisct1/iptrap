@@ -2,7 +2,7 @@
 [package]
 keywords = ["tcp", "honeypot", "sinkhole", "network", "security"]
 name = "iptrap"
-version = "1.0.10"
+version = "1.0.11"
 authors = ["Frank Denis <github@pureftpd.org>"]
 description = "Stateless TCP sinkhole and honeypot using SYN cookies, with initial payload capture and JSON logging"
 license = "ISC"
